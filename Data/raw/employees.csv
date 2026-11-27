@@ -1,0 +1,10 @@
+id,name,department,salary,city
+1,Ram,IT,60000,Hyderabad
+2,Sita,HR,50000,Vijayawada
+3,Krishna,IT,75000,Guntur
+4,Anil,Finance,65000,Nellore
+5,Priya,Marketing,55000,Tirupati
+6,Kiran,IT,,Visakhapatnam
+7,Ravi,Finance,70000,Kurnool
+8,Lakshmi,HR,50000,Vijayawada
+8,Lakshmi,HR,50000,Vijayawada
